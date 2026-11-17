@@ -1,18 +1,10 @@
 # Global FP&A: Multi-Currency Budget vs Actuals
 
+Budget vs actuals analysis for a fictional global data centre operator, with FX variance
+analysis and USD group reporting.
 
+**Status:** In progress. Stage 1 of 5 complete
+**Last updated:** 17/11/2026
 
-Budget vs Actual Project
-
-
-
-Status: in progress
-
-
-
-Last Updated:29/10/2026
-
-
-
-
-
+## Project Docs
+- [Company specification](docs/company_spec.md)
