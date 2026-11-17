@@ -4,6 +4,7 @@ Budget vs actuals analysis for a fictional global data centre operator, with FX 
 analysis and USD group reporting.
 
 **Status:** In progress. Stage 1 of 5 complete
+
 **Last updated:** 17/11/2026
 
 ## Project Docs
