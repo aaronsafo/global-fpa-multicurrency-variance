@@ -1,0 +1,9 @@
+entity_code,country,region,currency,annual_budget_usd
+US01,United States,Americas,USD,5000000.0
+BR01,Brazil,Americas,BRL,1200000.0
+UK01,United Kingdom,EMEA,GBP,3000000.0
+DE01,Germany,EMEA,EUR,2400000.0
+AE01,UAE,EMEA,AED,1100000.0
+SG01,Singapore,APAC,SGD,2200000.0
+JP01,Japan,APAC,JPY,1800000.0
+AU01,Australia,APAC,AUD,1300000.0
