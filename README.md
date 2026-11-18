@@ -9,4 +9,4 @@ analysis and USD group reporting.
 
 ## Project Docs
 - [Company specification](docs/company_spec.md)
- [Data generation notebook](scripts/generate_data.ipynb)
+-  [Data generation notebook](scripts/generate_data.ipynb)
